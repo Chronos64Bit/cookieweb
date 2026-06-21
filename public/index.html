@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="robots" content="noindex" />
+  <meta name="theme-color" content="#F3ECDD" />
+  <title>Cookie Getter</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Hanken+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header class="top">
+      <span class="wordmark">Cookie&nbsp;Getter</span>
+      <span class="tag">for Sparx</span>
+    </header>
+
+    <section id="start-panel" class="card">
+      <p class="eyebrow">No password. Nothing saved.</p>
+      <h1 class="hero">Grab your Sparx<br />cookies.</h1>
+      <p class="lede">A real Sparx login opens right here in the page. You sign in like
+        normal, and the second you land on your dashboard your cookies drop out below
+        ready to copy.</p>
+      <button id="start-btn" class="btn btn-go">Open Sparx login</button>
+      <ul class="reassure">
+        <li>You type into the real Sparx page, so we never see your password.</li>
+        <li>Cookies live in memory for one moment, then they're gone.</li>
+      </ul>
+    </section>
+
+    <section id="queue-panel" class="card center hidden">
+      <div class="spinner" aria-hidden="true"></div>
+      <p id="queue-text" class="status">Finding you a slot…</p>
+    </section>
+
+    <section id="stream-panel" class="card pad-tight hidden">
+      <p class="banner">Sign in below like you always do. Your cookies appear the moment
+        you reach your dashboard.</p>
+      <div id="canvas-wrap">
+        <div id="screen"></div>
+        <div id="stream-hint" class="overlay">Loading Sparx…</div>
+      </div>
+      <div class="stream-bar">
+        <button id="kbd-btn" class="btn btn-mini">⌨ Keyboard not showing? Click here!</button>
+      </div>
+    </section>
+
+    <section id="result-panel" class="card hidden">
+      <span class="stamp">got 'em</span>
+      <h2 class="hero small">Here are your cookies.</h2>
+      <p class="lede tight">Copy these wherever you need them. We didn't save a thing.</p>
+      <textarea id="cookie-out" class="token" readonly rows="4" spellcheck="false"></textarea>
+      <div class="row">
+        <button id="copy-btn" class="btn btn-go">Copy cookies</button>
+        <button id="again-btn" class="btn btn-ghost">Start over</button>
+      </div>
+    </section>
+
+    <section id="message-panel" class="card hidden">
+      <span class="stamp warn">heads up</span>
+      <p id="message-text" class="status"></p>
+      <button id="retry-btn" class="btn btn-go">Try again</button>
+    </section>
+
+    <footer class="foot">A Ventryx service</footer>
+  </div>
+
+  <textarea id="kbd" autocomplete="off" autocorrect="off" autocapitalize="none"
+            spellcheck="false" inputmode="text" aria-hidden="true" tabindex="-1"></textarea>
+
+  <script type="module" src="client.js"></script>
+</body>
+</html>

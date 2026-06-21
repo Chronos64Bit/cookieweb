@@ -1,0 +1,21 @@
+{
+  "name": "sparx-cookie-getter",
+  "version": "1.0.0",
+  "description": "Supervised remote-browser login that hands a user their Sparx session cookies without ever taking their password.",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "Ventryx",
+  "license": "UNLICENSED",
+  "private": true,
+  "dependencies": {
+    "@novnc/novnc": "^1.7.0",
+    "express": "^5.2.1",
+    "playwright": "^1.55.0",
+    "playwright-extra": "^4.3.6",
+    "puppeteer-extra-plugin-stealth": "^2.11.2",
+    "ws": "^8.18.0"
+  }
+}

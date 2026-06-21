@@ -1,0 +1,46 @@
+{
+  "port": 8787,
+  "host": "127.0.0.1",
+
+  "streamMode": "vnc",
+
+  "maxConcurrent": 3,
+  "maxQueue": 200,
+  "queueWaitMs": 0,
+
+  "vnc": {
+    "displayBase": 100,
+    "rfbPortBase": 6000,
+    "debugPortBase": 9200,
+    "chromePath": "google-chrome"
+  },
+
+  "idleTimeoutMs": 90000,
+  "hardTimeoutMs": 300000,
+
+  "rateLimit": {
+    "windowMs": 60000,
+    "maxPerIp": 5
+  },
+
+  "screencast": {
+    "format": "jpeg",
+    "quality": 40,
+    "maxWidth": 1280,
+    "maxHeight": 800,
+    "everyNthFrame": 1,
+    "maxBufferedBytes": 0,
+    "minFrameIntervalMs": 50
+  },
+
+  "viewport": { "width": 1280, "height": 800 },
+
+  "startUrl": "https://selectschool.sparx-learning.com/?app=sparx_learning",
+
+  "loginProxy": {
+    "server": "",
+    "username": "",
+    "password": "",
+    "bypass": ""
+  }
+}
